@@ -1,6 +1,4 @@
 package es.studium;
-
-
 /**
  * Clase Cliente
  * @author Manuela de la Fuente
@@ -14,6 +12,9 @@ package es.studium;
 		private String direccion; 
 		
 	//Constructores	
+		/**
+		 * Crea un cliente vacío, sin datos: dni, nombre y dirección vacíos.
+		 */
 	public Cliente()
 	{
 		this.dni="";
@@ -22,7 +23,12 @@ package es.studium;
 		
 	}
 	
-	
+	/**
+	 * Sirve para crear un cliente poniendo sus datos desde el principio.
+	 * @param nombre
+	 * @param dni
+	 * @param direccion
+	 */
 	public Cliente(String nombre, String dni, String direccion)
 	{
 		this.dni=dni;

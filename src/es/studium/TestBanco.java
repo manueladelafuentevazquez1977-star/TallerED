@@ -1,15 +1,23 @@
 package es.studium;
-
+/**
+ * Class TestBanco, para comprobar el funcionamineto de las cuentas de los clientes
+ * @author Manuela de la Fuente
+ * @version 1.0
+ */
 public class TestBanco
 {
-
+/**
+ * Modifica el saldo
+ * @param numero (la cantidad modificable)
+ * @param cuenta (cuenta que se modifica)
+ */
 		public static void calcularSaldo(int numero, Cuenta cuenta)
 		{
 			cuenta.setSaldo(cuenta.getSaldo()+ numero );
 			
 		}
 		
-	public static int  SALDOMINIMO = 100;/*extraer una constante*/
+	public static final int  SALDOMINIMO = 100;/*extraer una constante*/
 	public static void main(String[] args)
 	{
 	/* Antonio y Beatriz se hacen clientes del banco */

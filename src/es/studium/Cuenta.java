@@ -1,7 +1,7 @@
 package es.studium;
 
 /**
- * Clase Cliente
+ * Clase Cuenta
  * @author Manuela de la Fuente
  * @version 1.0
  */
@@ -14,6 +14,9 @@ public class Cuenta
 
 	
 	//Constructores
+	/**
+	 * Aquí creo la cuenta vacía: id a 0, saldo a 0 y sin cliente puesto todavía
+	 */
 	public Cuenta()
 	{
 		this.id=0;
@@ -21,7 +24,12 @@ public class Cuenta
 		this.cliente=null;
 	}
 	
-	
+	/**
+	 * Este lo uso para crear la cuenta que ya está completa, poniendo el id, el saldo con el que empieza  y el cliente al que pertenece.
+	 * @param id
+	 * @param saldo
+	 * @param cliente
+	 */
 	public Cuenta(int id, double saldo, Cliente cliente) 
 	{
 		this.id=id; 
